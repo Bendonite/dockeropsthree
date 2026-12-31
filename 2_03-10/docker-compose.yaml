@@ -1,8 +1,6 @@
 services:
   frontend:
     image: bendonite/frontend
-    ports:
-      - 5001:5001
 
   backend:
     image: bendonite/backend
@@ -14,8 +12,6 @@ services:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
       - POSTGRES_DATABASE=postgres
-    ports:
-      - 8080:8080
     depends_on:
       - redis
       - db
